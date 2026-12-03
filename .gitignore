@@ -1,0 +1,26 @@
+# Secrets and local configuration
+**/.env
+**/.env.*
+!**/.env.example
+backend/credentials.json
+**/credentials.json
+client_secret*.json
+token.json
+**/token.json
+
+# Runtime data and downloaded files
+data/*
+!data/.gitkeep
+downloads/*
+!downloads/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
